@@ -5,6 +5,10 @@
   z-index: 2;
 }
 
+.header_centered {
+  right: 130px;
+}
+
 .header__nav{
   display: flex;
   justify-content: space-between;
@@ -38,12 +42,20 @@
     top: 30px;
     left: 30px;
   }
+
+  .header_centered {
+    right: 30px;
+  }
 }
 
 @media (max-width: 800px) {
   .header{
     top: 20px;
     left: 20px;
+  }
+
+  .header_centered {
+    right: 20px;
   }
 
   .header__title{
@@ -69,7 +81,7 @@
 
 @media (max-width: 500px) {
   .header{
-    top: 15px;
-    left: 15px;
+    top: 10px;
+    left: 10px;
   }
 }

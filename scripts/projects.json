@@ -1,0 +1,93 @@
+[
+  {
+    "name": "Sistema Web de Triagem Digital",
+    "desc": "Permite cadastrar sintomas e receber um score de risco baseado no protocolo de Manchester. Desenvolvido como atividade da Jornada Científica 2026 do curso de Análise e Desenvolvimento de Sistemas. Atualmente apenas um protótipo com intenção de ser expandido.",
+    "img": "triagem.png",
+    "type": "Faculdade",
+    "tags": ["javascript", "html", "css", "pwa"],
+    "link": "https://github.com/NaomiMoon6/triagem"
+  },
+
+  {
+    "name": "Descarte de Eletrônicos Consciente (DEC)",
+    "desc": "Aplicação web com mapa interativo para localização de pontos de descarte de eletrônicos em São Lourenço, MG. Utiliza a API leaflet para implementar mapas interativos.",
+    "img": "dec.png",
+    "type": "Faculdade",
+    "tags": ["javascript", "html", "css", "php", "mySQL", "api"],
+    "link": "https://github.com/silverioJose/DEC"
+  },
+
+  {
+    "name": "Sistema para Concursos Públicos de Carmo de Minas",
+    "desc": "Sistema web em PHP orientado a objetos + MySQL para inscrição, classificação, recursos e leilão de vagas de profissionais da educação.",
+    "type": "Faculdade",
+    "img": "SistemaConcurso.png",
+    "tags": ["php", "html", "css", "mySQL"],
+    "link": "https://github.com/NaomiMoon6/Sistema_Concurso"
+  },
+
+  {
+    "name": "PetCare",
+    "desc": "Aplicativo Electron para cadastro de pets com registros de lembretes e vacinas respectivos. Projeto pessoal com a intenção de expandir meus conhecimentos sobre web-apps. ",
+    "img": "PetCare.png",
+    "type": "Pessoal",
+    "tags": ["javascript", "html", "css", "electron"],
+    "link": "https://github.com/NaomiMoon6/PetCare"
+  },
+
+  {
+    "name": "PetHome",
+    "desc": "Site e Progressive Web App de adoção e administração de abrigos para animais de rua. Atualmente apenas um conceito.",
+    "type": "Faculdade",
+    "img": "PetHome.png",
+    "tags": ["javascript", "html", "css", "pwa"],
+    "link": "https://github.com/NaomiMoon6/PetHome"
+  },
+
+
+
+  {
+    "name": "Web Project Around the US",
+    "desc": "Projetos 8 ao 12 do bootcamp de Desenvolvedor Web da TripleTen. O Around The U.S. é uma aplicação web interativa e responsiva voltada para o compartilhamento de fotos de viagens e locais favoritos. Aplica os conceitos de manipulação dinâmica do DOM, validação de formulários, arquitetura orientada a objetos e integração com um servidor real através de requisições assíncronas (API REST)",
+    "type": "TripleTen",
+    "img": "WebProjectAround.png",
+    "tags": ["javascript", "html", "css", "api"],
+    "link": "https://github.com/NaomiMoon6/web_project_around_pt"
+  },
+
+  {
+    "name": "Web Project Expenses",
+    "desc": "Projeto 7 do Bootcamp de Desenvolvedor Web da TripleTen. Aplicação web interativa desenvolvida para gerenciar o orçamento pessoal e categorizar gastos de forma prática. Este projeto prático teve como foco introduzir a lógica de programação com JavaScript, transformando uma interface estática em um sistema dinâmico de controle financeiro.",
+    "type": "TripleTen",
+    "img": "WebProjectExpenses.png",
+    "tags": ["javascript", "html", "css"],
+    "link": "https://github.com/NaomiMoon6/web_project_around_pt"
+  },
+
+  {
+    "name": "Web Project Homeland",
+    "desc": "Projetos 5 e 6 do Bootcamp de Desenvolvedor Web da TripleTen, O De Pátria para Pátria é uma página web institucional e responsiva desenvolvida para apresentar as cidades natais dos funcionários da TripleTen, utilizando como base o layout disponibilizado via Figma.",
+    "type": "TripleTen",
+    "img": "WebProjectHomeland.png",
+    "tags": ["responsivity", "html", "css"],
+    "link": "https://github.com/NaomiMoon6/web_project_around_pt"
+  },
+
+  {
+    "name": "Web Project Coffee Shop",
+    "desc": "Projeto 4 do Bootcamp de Desenvolvedor Web da TripleTen. O Triple Espresso é uma página de destino (landing page) com design minimalista e moderno, desenvolvida para simular a presença online de uma cafeteria fictícia. O foco principal do desenvolvimento foi a organização modular do CSS utilizando a metodologia BEM.",
+    "type": "TripleTen",
+    "img": "WebProjectCoffeeShop.png",
+    "tags": ["html", "css", "bem-methodology"],
+    "link": "https://github.com/NaomiMoon6/web_project_coffeeshop"
+  },
+
+  {
+    "name": "Web Project Library",
+    "desc": "Projeto 3 do Bootcamp de Desenvolvedor Web da TripleTen. O Triple Peaks é uma página institucional desenvolvida para simular a interface web de uma biblioteca. Projetado para consolidar os fundamentos essenciais da construção de páginas estáticas a partir de um briefing e design propostos.",
+    "type": "TripleTen",
+    "img": "WebProjectLibrary.png",
+    "tags": ["html", "css", "design"],
+    "link": "https://github.com/NaomiMoon6/web_project_library_pt"
+  }
+]

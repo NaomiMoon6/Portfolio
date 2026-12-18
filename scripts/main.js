@@ -30,7 +30,7 @@ window.addEventListener('mousemove', (e) => {
 
 async function drawCat() {
   const host = document.querySelector('.cat');
-  host.innerHTML = await (await fetch('assets/cat.svg')).text(); 
+  host.innerHTML = await (await fetch('assets/images/cat.svg')).text(); 
   const svg = host.querySelector('svg');
 
   // Center of each dot
@@ -91,7 +91,7 @@ function setTextSmooth(el, text) {
   }, { once: true });
 }
 
-const el = document.querySelector('.header__title'); // the element whose text changes
+const el = document.querySelector('.header__title_changing'); // the element whose text changes
 const THRESHOLD = 500;
 
 const TEXT_TOP = '⏾';

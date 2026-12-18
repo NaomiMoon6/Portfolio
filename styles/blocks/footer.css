@@ -44,8 +44,7 @@
     font-size: 13px;
     gap: 10px;
 
-    max-width: 350px !important;
-    margin: auto !important;
+    max-width: 95% !important;
   }
 
   .footer__name{

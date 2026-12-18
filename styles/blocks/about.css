@@ -114,6 +114,10 @@
 }
 
 @media (max-width: 800px) {
+  .about{
+    padding: 30px 0;
+  }
+
   .about__content{
     padding: 15px 0;
     flex-direction: column;

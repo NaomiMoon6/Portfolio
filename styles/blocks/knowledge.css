@@ -23,3 +23,11 @@
 
   margin: 20px 0;
 }
+@media (max-width: 1000px) {
+  .knowledge__content{
+    display: flex;
+    flex-direction: column;
+
+    padding: 50px 0;
+  }
+}

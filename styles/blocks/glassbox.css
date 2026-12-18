@@ -44,6 +44,11 @@
   transition: transform 0.3s cubic-bezier(0.25, 1, 0.5, 1);
 }
 
+.glass-button_small {
+  max-width: 100px;
+  max-height: 50px;
+}
+
 .glass-button:hover{
   background: radial-gradient(71.86% 50% at 50% 0%,#ae86f9ea,#7162d0),#0401151a;
 
