@@ -11,7 +11,7 @@
   {
     "name": "Descarte de Eletrônicos Consciente (DEC)",
     "desc": "Aplicação web com mapa interativo para localização de pontos de descarte de eletrônicos em São Lourenço, MG. Utiliza a API leaflet para implementar mapas interativos.",
-    "img": "dec.png",
+    "img": "DEC.png",
     "type": "Faculdade",
     "tags": ["javascript", "html", "css", "php", "mySQL", "api"],
     "link": "https://github.com/silverioJose/DEC"
